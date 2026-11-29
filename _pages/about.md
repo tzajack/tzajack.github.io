@@ -13,8 +13,16 @@ My research interests include quantum information and computing, quantum error c
 
 I am also a principal developer of [Lean-QIT](https://github.com/QuAIR/Lean-QIT), an open-source Lean 4 formal infrastructure for quantum information theory.
 
+News
+======
+
+* **25 November 2026:** Our paper [Logical entangling by qubit permutations in hypergraph products](https://doi.org/10.1103/3f43-3lb3) has been accepted in **Physical Review A**.
+
 Academic Publications and Preprints
 ======
+
+* [Finite Nonsignalling Resources Suffice to Simulate Entangled Qubits](https://arxiv.org/abs/2610.32319)<br>
+  <strong>Tang, Z.</strong>, Wang, X., & Bai, G.
 
 * [Classical Capacity and Entanglement Cost of the Amplitude Damping Channel](https://arxiv.org/abs/2609.28592)<br>
   <strong>Tang, Z.</strong>, Zhu, C., Bai, G., & Wang, X.<br>
@@ -23,8 +31,9 @@ Academic Publications and Preprints
 * [A Sharp Local-Question Threshold for GHZ-Equatorial Completeness in Four-Player XOR Games](https://arxiv.org/abs/2608.11139)<br>
   <strong>Tang, Z.</strong>, Zhu, C., Bai, G., Wang, X., & Chen, R.
 
-* [Logical Entangling with Phantom Codes in Hypergraph Products](https://arxiv.org/abs/2607.12948)<br>
-  He, K.<sup>*</sup>, <strong>Tang, Z.</strong><sup>*</sup>, Li, Z., Bai, G., & Wang, X.
+* [Logical entangling by qubit permutations in hypergraph products](https://doi.org/10.1103/3f43-3lb3)<br>
+  He, K.<sup>*</sup>, <strong>Tang, Z.</strong><sup>*</sup>, Li, Z., Bai, G., & Wang, X.<br>
+  <small>Accepted in <em>Physical Review A</em> (25 November 2026). [arXiv](https://arxiv.org/abs/2607.12948)</small>
 
 * [Lean-QIT: Towards a Formal Infrastructure for Quantum Information Theory](https://arxiv.org/abs/2607.09632)<br>
   Zhu, C., <strong>Tang, Z.</strong>, Zhen, G., Cao, Y., Zhao, Y., Chen, R., Zhao, X., Zhang, L., & Wang, X.

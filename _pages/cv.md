@@ -21,13 +21,17 @@ Academic Publications and Preprints
 ======
 Primary Publications
 ------
+* [Finite Nonsignalling Resources Suffice to Simulate Entangled Qubits](https://arxiv.org/abs/2610.32319)<br>
+  <strong>Tang, Z.</strong>, Wang, X., & Bai, G.
+
 * [Classical Capacity and Entanglement Cost of the Amplitude Damping Channel](https://arxiv.org/abs/2609.28592)<br>
   <strong>Tang, Z.</strong>, Zhu, C., Bai, G., & Wang, X.<br>
   <small>Cited by OpenAI in its [work on Problem 276](https://github.com/openai/math/blob/main/preprints/Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026/paper.pdf) (Reference [18]).</small>
 * [A Sharp Local-Question Threshold for GHZ-Equatorial Completeness in Four-Player XOR Games](https://arxiv.org/abs/2608.11139)<br>
   <strong>Tang, Z.</strong>, Zhu, C., Bai, G., Wang, X., & Chen, R.
-* [Logical Entangling with Phantom Codes in Hypergraph Products](https://arxiv.org/abs/2607.12948)<br>
-  He, K.<sup>*</sup>, <strong>Tang, Z.</strong><sup>*</sup>, Li, Z., Bai, G., & Wang, X.
+* [Logical entangling by qubit permutations in hypergraph products](https://doi.org/10.1103/3f43-3lb3)<br>
+  He, K.<sup>*</sup>, <strong>Tang, Z.</strong><sup>*</sup>, Li, Z., Bai, G., & Wang, X.<br>
+  <small>Accepted in <em>Physical Review A</em> (25 November 2026). [arXiv](https://arxiv.org/abs/2607.12948)</small>
 * [Lean-QIT: Towards a Formal Infrastructure for Quantum Information Theory](https://arxiv.org/abs/2607.09632)<br>
   Zhu, C., <strong>Tang, Z.</strong>, Zhen, G., Cao, Y., Zhao, Y., Chen, R., Zhao, X., Zhang, L., & Wang, X.
 * [Simulation of adjoints and Petz recovery maps for unknown quantum channels](https://arxiv.org/abs/2602.05828)<br>

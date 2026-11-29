@@ -22,6 +22,11 @@
         "network": "World Cube Association",
         "username": "2024TANG06",
         "url": "https://www.worldcubeassociation.org/persons/2024TANG06"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "yt1I-ToAAAAJ",
+        "url": "https://scholar.google.com/citations?user=yt1I-ToAAAAJ&hl=en"
       }
     ]
   },
@@ -96,6 +101,13 @@
   "references": [],
   "publications": [
     {
+      "name": "Finite Nonsignalling Resources Suffice to Simulate Entangled Qubits",
+      "publisher": "arXiv",
+      "releaseDate": "2026",
+      "website": "https://arxiv.org/abs/2610.32319",
+      "summary": "Tang, Z., Wang, X., & Bai, G."
+    },
+    {
       "name": "Classical Capacity and Entanglement Cost of the Amplitude Damping Channel",
       "publisher": "arXiv",
       "releaseDate": "2026",
@@ -110,11 +122,11 @@
       "summary": "Tang, Z., Zhu, C., Bai, G., Wang, X., & Chen, R."
     },
     {
-      "name": "Logical Entangling with Phantom Codes in Hypergraph Products",
-      "publisher": "arXiv",
+      "name": "Logical entangling by qubit permutations in hypergraph products",
+      "publisher": "Physical Review A (accepted)",
       "releaseDate": "2026",
-      "website": "https://arxiv.org/abs/2607.12948",
-      "summary": "He, K.*, Tang, Z.*, Li, Z., Bai, G., & Wang, X."
+      "website": "https://doi.org/10.1103/3f43-3lb3",
+      "summary": "He, K.*, Tang, Z.*, Li, Z., Bai, G., & Wang, X. Accepted on 25 November 2026. Preprint: arXiv:2607.12948."
     },
     {
       "name": "Lean-QIT: Towards a Formal Infrastructure for Quantum Information Theory",
