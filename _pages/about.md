@@ -16,7 +16,6 @@ I am also a principal developer of [Lean-QIT](https://github.com/QuAIR/Lean-QIT)
 News
 ======
 
-* **December 2026** — I co-organized and hosted the [QIT × AI online workshop](https://qit-ai.github.io/) and [spoke about the classical capacity and entanglement cost of the amplitude damping channel](https://qit-ai.github.io/talks.html#ziao-tang).
 * **25 November 2026:** Our paper [Logical entangling by qubit permutations in hypergraph products](https://doi.org/10.1103/3f43-3lb3) has been accepted in **Physical Review A**.
 
 Academic Publications and Preprints
