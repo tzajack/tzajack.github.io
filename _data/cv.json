@@ -152,6 +152,13 @@
   ],
   "presentations": [
     {
+      "name": "Classical Capacity and Entanglement Cost of the Amplitude Damping Channel",
+      "event": "QIT × AI 2026 Winter Session",
+      "date": "2026-12-01",
+      "location": "Online",
+      "description": "Co-organizer, host and speaker"
+    },
+    {
       "name": "Simulation of adjoints and Petz recovery maps for unknown quantum channels",
       "event": "Beyond IID in Information Theory 14",
       "date": "2026-06-22",
@@ -160,6 +167,13 @@
     }
   ],
   "teaching": [
+    {
+      "course": "UFUG 2103: Linear Algebra",
+      "institution": "The Hong Kong University of Science and Technology (Guangzhou)",
+      "date": "2026",
+      "role": "Teaching Assistant",
+      "description": "Linear Algebra"
+    },
     {
       "course": "AIAA 4711: Introduction to Advanced Algorithmic Techniques",
       "institution": "The Hong Kong University of Science and Technology (Guangzhou)",

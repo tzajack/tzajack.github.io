@@ -51,11 +51,15 @@ Infrastructure Library
 
 Conference Participation
 ======
+* [QIT × AI 2026 Winter Session](https://qit-ai.github.io/), December 1, 3 and 4, 2026, online
+  * Co-organizer and host
+  * Talk on December 1 — [Classical Capacity and Entanglement Cost of the Amplitude Damping Channel](https://qit-ai.github.io/talks.html#ziao-tang)
 * [Beyond IID in Information Theory 14](https://biid-2026-website-git-dev-jingtian-zhaos-projects.vercel.app), June 22 - June 26, 2026, CUHK-Shenzhen, China
   * Poster Presentation: Simulation of adjoints and Petz recovery maps for unknown quantum channels
 
 Teaching
 ======
+* 2026: Teaching Assistant, [UFUG 2103: Linear Algebra](/teaching/ufug-2103)
 * 2025-26 Spring: Teaching Assistant, AIAA 4711: Introduction to Advanced Algorithmic Techniques
 
 Skills
